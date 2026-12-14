@@ -1,10 +1,6 @@
 # Railway-Monitoring
 
-Workspace and notebook (`CIEM2008_case_study_v2025.ipynb`) for railway monitoring data analysis, signal processing, prediction, and coupling Python with a local MATLAB finite element (FE) model (`TRACK_v3.0`).
-
-**Repository:** https://github.com/PedroConti0/Railway-Monitoring
-
-> **Note on `TRACK_v3.0`:** Because `TRACK_v3.0` is excluded from this GitHub repository (rather than committed as a nested gitlink/submodule), place your local `TRACK_v3.0` folder inside the `Railway-Monitoring` working directory before running the notebook.
+**Note on `TRACK_v3.0`:** Because `TRACK_v3.0` is excluded from this GitHub repository (rather than committed as a nested gitlink/submodule), place your local `TRACK_v3.0` folder inside the `Railway-Monitoring` working directory before running the notebook. The FE model does not have publishing permissions and must be downloaded by the user individually.
 
 ## Step-by-Step Setup Before Running the Notebook
 
