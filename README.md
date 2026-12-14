@@ -23,6 +23,7 @@ Confirm that the target Python executable exists at:
 ```text
 c:\Users\[user]\tudelft-conda\envs\Railway_Monitoring\python.exe
 ```
+This can be done by running the first cell in `CIEM2008_case_study_v2025.ipynb`. This will tell you the path of your newly created conda environment. Use this path for all subsequent environment calls.
 
 ### Step 2: Install Python Packages Directly into the Environment Executable
 
